@@ -6,8 +6,7 @@ public class Day05 : IRun<long, long>
     private const int LIMIT = 9999;
     public (long, long) Run()
     {
-        string fileName = Path.Combine(
-            Helper.GetInputFilesDir(), "aoc5.txt");
+        string fileName = Path.Combine(Helper.GetInputFilesDir(), "aoc5.txt");
 
         var instructions = File.ReadAllText(fileName)
             .Trim()
@@ -63,13 +62,11 @@ public class Day05 : IRun<long, long>
         }
         else if (command.StartsWith('*'))
         {
-            int multiplier = int.Parse(command[1..]);
-            result = (long)value * multiplier;
+            result = (long)value * int.Parse(command[1..]);
         }
         else if (command.StartsWith('/'))
         {
-            int divisor = int.Parse(command[1..]);
-            result = value / divisor;
+            result = value / int.Parse(command[1..]);
         }
         else if (command.Contains("->"))
         {
