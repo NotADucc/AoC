@@ -7,7 +7,7 @@ public class Program
     {
         try
         {
-            const int YEAR = 2025;
+            const int YEAR = 2026;
 
             Stopwatch sw = new Stopwatch();
             sw.Start();
